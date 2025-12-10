@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+img{
+    max-width: 100%;
+}
+.flex{
+    display: flex;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+ol,ul{
+    list-style: none;
+}
+a,span{
+    display: inline-block;
+    text-decoration: none;
+}
+.text-left{
+    text-align: left;
+}
+.text-right{
+    text-align: right;
+}
+.text-center{
+    text-align: center;
+}
+.fixedPadding{
+    padding: 80px 0;
+}
+
+body,h1,h2,h3,h4,h5,h6,p,a,span{
+    font-family: "Work Sans", sans-serif;
+    color: #131313;
+}
+
+.fixedText h1{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.fixedText p{
+    line-height: 26px;
+    color: #727272;
+    margin-bottom: 20px;
+}
+.btn a span {
+	color: #fff;
+	background-color: #FF900E;
+	font-weight: 600;
+	font-size: 20px;
+	padding: 20px 25px;
+	border-radius: 8px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+h1,h2,h3,h4,h5,h6{
+    color: #131313;
+}
+a{
+    color: #424242;
+}
+p{
+    color: #727272;
+}
+
+/* header section */
+
+.headerSection{
+    background-color: #fff4e7;
+}
+
+
+
+/* nav section */
+
+.navSection{
+    padding: 40px 0;
+}
+.navSection .flex{
+    justify-content: space-between;
+    align-items: center;
+}
+.navSection .logo h1{
+    font-size: 45px;
+}
+.navSection .logo h1 a{
+    color: #131313;
+}
+.navSection .nav{
+    line-height: 26px;
+}
+.navSection .nav ul li{
+    display: inline-block;
+    padding: 0 30px;
+}
+.navSection .nav ul li a{
+    font-size: 18px;
+    color: #424242;
+    font-weight: 500;
+}
+
+/* banner Section */
+
+.bannerSection{
+    padding: 50px 0;
+}
+.bannerSection .fixedText h1{
+    font-size: 64px;
+}
+.bannerSection .fixedText p{
+    width: 60%;
+    margin: 0 auto;
+}
+
+/* team section */
+
+.teamSection .container{
+    width: 70%;
+}
+.teamSection .flex{
+    align-items: center;
+}
+
+.teamLeft .flex{
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.teamRight{
+    flex-shrink: 1.4;
+}
+.teamRight .fixedText .text1{
+    color: #727272;
+    font-weight: 500;
+}
+.teamRight .fixedText .text2{
+    color: #FF900E;
+}
+
+
+/* feature Section */
+
+.featureSection .fixedText h1{
+    position: relative;
+    margin-left: 30px;
+    margin-top: 50px;
+}
+.featureSection .fixedText h1::before{
+    content: "";
+    height: 100px;
+    width: 5px;
+    background-color: #FF900E;
+    position: absolute;
+    top:  0;
+    left: -30px;
+}
+.featureSection .flex{
+   gap: 150px;
+}
+.featureSection .featureLeft{
+    width: 40%;
+}
+.featureSection .featureLeft .mainText .gird {
+	padding: 30px 50px 30px 30px;
+	border-radius: 5px;
+	box-shadow: 0 0 20px rgba(0,0,0,.1);
+	margin-bottom: 20px;
+}
+.featureSection .featureLeft .mainText .gird h3{
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.featureSection .featureLeft .mainText .gird p{
+    line-height: 26px;
+}
+.featureRight {
+    position: relative;
+}
+.featureRight .afterText {
+	background-color: #FF900E;
+	display: inline-block;
+	padding: 40px 30px;
+	border-radius: 10px;
+	position: absolute;
+	bottom: -15px;
+	left: -77px;
+}
+.featureRight .afterText h1{
+    color: #fff;
+    font-size: 65px;
+}
+.featureRight .afterText p{
+    color: #fff;
+    font-size: 25px;
+    text-align: center;
+}
+
+/* fact Section */
+
+.factSection .fixedText p{
+    width: 68%;
+}
+.factSection .flex1{
+    justify-content: space-around;
+}
+.factSection  .gird{
+    padding: 50px 30px;
+    border: 1px solid #FF900E;
+    border-radius: 5px;
+    margin: 50px 0;
+}
+.factSection  .gird h2{
+    color: #424242;
+    font-size: 45px;
+    margin: 10px 0;
+}
+.factSection  .gird p{
+    color: #727272;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+
+
+/* sponsor Section */
+
+.sponsorSection .flex{
+    justify-content: center;
+}
+.sponsorSection .fixedText p {
+	width: 67%;
+	margin: 0 auto;
+}
+
+.sponsorSection .flex1{
+    justify-content: space-between;
+}
+.sponsorSection img{
+    margin: 40px 0;
+}
+
+
+
+/* footerSection */
+
+.footerSection{
+    padding: 40px 0;
+    background-color: #fff4e7;
+}
+.footerSection .flex{
+    justify-content: center;
+}
+.footerSection p{
+    color: #424242;
+    font-size: 20px;
+}
