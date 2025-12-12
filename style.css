@@ -57,6 +57,17 @@ body,h1,h2,h3,h4,h5,h6,p,a,span{
 	border-radius: 8px;
     margin-top: 20px;
     margin-bottom: 50px;
+    transition: .4s all;
+}
+.btn a span:hover{
+	color: #fff;
+	background-color: #db7e14;
+	font-weight: 600;
+	font-size: 20px;
+	padding: 20px 25px;
+	border-radius: 8px;
+    margin-top: 20px;
+    margin-bottom: 50px;
 }
 h1,h2,h3,h4,h5,h6{
     color: #131313;
@@ -91,18 +102,79 @@ p{
 .navSection .logo h1 a{
     color: #131313;
 }
-.navSection .nav{
+.navSection .menu{
     line-height: 26px;
 }
-.navSection .nav ul li{
+.navSection .menu ul li{
     display: inline-block;
     padding: 0 30px;
 }
-.navSection .nav ul li a{
+.navSection .menu ul li a{
+    font-size: 18px;
+    color: #424242;
+    font-weight: 500;
+    transition: .3s;
+}
+.navSection .menu ul li a:hover{
+    color: #FF900E;
+}
+
+.toggleBtn{
+    font-size: 25px;
+    cursor: pointer;
+    color: #131313;
+    display: none;
+    text-align: right;
+}
+/* mobile drop down menu */
+
+.navSection{
+    padding: 40px 0;
+    position: relative;
+}
+.navSection .flex{
+    justify-content: space-between;
+    align-items: center;
+}
+.navSection .logo h1{
+    font-size: 45px;
+}
+.navSection .logo h1 a{
+    color: #131313;
+}
+.navSection .mobileDropDown{
+    background-color: #e0d0bc;
+    position: absolute;
+    top: 100px;
+    left: 0;
+    right: 0;
+    height: 0;
+    overflow: hidden;
+    display: none;
+    transition: height .4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.navSection .mobileDropDown ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.navSection .mobileDropDown ul li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 100px;
+}
+.navSection .mobileDropDown ul li a{
     font-size: 18px;
     color: #424242;
     font-weight: 500;
 }
+
+.mobileDropDown.open{
+    height: auto;
+}
+
 
 /* banner Section */
 
@@ -124,14 +196,20 @@ p{
 }
 .teamSection .flex{
     align-items: center;
+    gap: 50px;
 }
 
-.teamLeft .flex{
-    flex-wrap: wrap;
-    gap: 20px;
+.teamLeft .grid{
+    display: grid;
+    grid-template-columns: 300px 300px;
+    grid-template-rows: 300px 300px;
+    gap: 40px;
 }
 .teamRight{
     flex-shrink: 1.4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 .teamRight .fixedText .text1{
     color: #727272;
@@ -198,7 +276,9 @@ p{
     font-size: 25px;
     text-align: center;
 }
-
+.featureRight .image{
+    position: relative;
+}
 /* fact Section */
 
 .factSection .fixedText p{
@@ -207,11 +287,20 @@ p{
 .factSection .flex1{
     justify-content: space-around;
 }
-.factSection  .gird{
-    padding: 50px 30px;
-    border: 1px solid #FF900E;
-    border-radius: 5px;
-    margin: 50px 0;
+.factSection .gird {
+	border: 1px solid #FF900E;
+	border-radius: 5px;
+	width: 250px;
+	height: 250px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+.factSection .flex{
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 50px;
 }
 .factSection  .gird h2{
     color: #424242;
@@ -232,6 +321,9 @@ p{
 .sponsorSection .flex{
     justify-content: center;
 }
+.sponsorSection .fixedText{
+    margin-bottom: 60px;
+}
 .sponsorSection .fixedText p {
 	width: 67%;
 	margin: 0 auto;
@@ -239,9 +331,11 @@ p{
 
 .sponsorSection .flex1{
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 50px;
 }
 .sponsorSection img{
-    margin: 40px 0;
+    filter: grayscale(100);
 }
 
 
@@ -251,6 +345,10 @@ p{
 .footerSection{
     padding: 40px 0;
     background-color: #fff4e7;
+    width: 80%;
+    margin: 0 auto;
+    border-radius: 5px;
+    margin-bottom: 200px;
 }
 .footerSection .flex{
     justify-content: center;
@@ -258,4 +356,225 @@ p{
 .footerSection p{
     color: #424242;
     font-size: 20px;
+}
+
+
+
+
+
+
+
+/* responsive design */
+
+@media (max-width: 1400px) {
+    .teamLeft .grid {
+	display: grid;
+	grid-template-columns: 250px 250px;
+	grid-template-rows: 250px 250px;
+	gap: 20px;
+}
+.featureRight .afterText p {
+	font-size: 22px;
+}
+.featureRight .afterText h1 {
+	font-size: 50px;
+}
+.featureSection .featureLeft {
+	width: 50%;
+}
+.featureSection .featureLeft .mainText .gird {
+	padding: 20px 24px 18px 20px;
+}
+.featureSection .featureLeft {
+	width: 54%;
+}
+.featureSection .flex {
+	gap: 60px;
+}
+.featureSection .fixedText h1 {
+	margin-top: 0;
+}
+.featureRight .afterText h1 {
+	font-size: 40px;
+}
+.featureRight .afterText p {
+	font-size: 20px;
+}
+.featureRight .afterText {
+	background-color: #FF900E;
+	display: inline-block;
+	padding: 25px 25px;
+	border-radius: 10px;
+	position: absolute;
+	bottom: -50px;
+	left: -48px;
+}
+.sponsorSection img {
+	width: 150px;
+}
+
+}
+@media (max-width: 1200px) {
+    .teamLeft .grid {
+	display: grid;
+	grid-template-columns: 220px 220px;
+	grid-template-rows: 220px 220px;
+	gap: 15px;
+}
+.teamSection .container {
+	width: 85%;
+}
+.container {
+	width: 85%;
+	margin: 0 auto;
+}
+}
+@media (max-width: 1080px) {
+    .navSection .flex {
+    gap: 30px;
+}
+.navSection .nav ul li {
+	padding: 0 20px;
+}
+.bannerSection {
+	padding: 10px 0;
+}
+.bannerSection .fixedText h1 {
+	font-size: 45px;
+}
+.bannerSection .fixedText p {
+	width: 80%;
+}
+.teamSection .container {
+	width: 90%;
+}
+
+.factSection .flex{
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+
+}
+
+@media (max-width: 1000px) {
+    .fixedText h1 {
+	font-size: 40px;
+}
+
+.featureSection .featureLeft {
+	width: 100%;
+}
+.featureSection .flex {
+	flex-direction: column-reverse;
+    gap: 80px;
+}
+.featureRight {
+	text-align: center;
+}
+.featureRight {
+	text-align: center;
+}
+.featureRight .image {
+	width: 80%;
+	margin: 0 auto;
+}
+.footerSection p {
+	font-size: 18px;
+}
+.navSection .logo h1 {
+	font-size: 30px;
+}
+
+/* dropdown menu */
+
+    .menu ul{
+        display: none;
+    }
+    .toggleBtn{
+        display: block;
+    }
+    .navSection .mobileDropDown{
+        display: block;
+    }
+
+
+}
+@media (max-width: 768px) {
+    .btn a span {
+	font-size: 18px;
+}
+.bannerSection .fixedText p {
+	width: 100%;
+}
+.bannerSection .fixedText h1 {
+	font-size: 40px;
+}
+.sponsorSection .fixedText p {
+	width: 100%;
+}
+.sponsorSection img {
+	width: 120px;
+}
+.footerSection p {
+	font-size: 16px;
+}
+
+
+}
+@media (max-width: 800px) {
+    .teamSection .flex {
+	flex-direction: column;
+}
+.teamLeft .grid {
+	display: grid;
+	grid-template-columns: 250px 250px;
+	grid-template-rows: 250px 250px;
+	gap: 15px;
+}
+}
+
+@media (max-width: 600px) {
+    .btn a span {
+	font-size: 16px;
+    margin-bottom: 30px;
+}
+.fixedText p {
+	margin-bottom: 0px;
+}
+.container {
+	width: 90%;
+}
+.teamLeft .grid {
+	display: grid;
+	grid-template-columns: 200px 200px;
+	grid-template-rows: 200px 200px;
+	gap: 15px;
+}
+.fixedPadding {
+	padding: 50px 0;
+}
+.featureRight .afterText p {
+	font-size: 16px;
+}
+.featureRight .afterText h1 {
+	font-size: 30px;
+}
+.featureLeft .fixedText p {
+	margin-bottom: 20px;
+}
+.factSection .fixedText p {
+	width: 100%;
+}
+.sponsorSection .flex1 {
+	width: 85%;
+	margin: 0 auto;
+}
+.footerSection {
+	width: 100%;
+	margin-bottom: 100px;
+}
+
+
 }

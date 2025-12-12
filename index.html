@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>G3 Architects</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,7 +23,25 @@
                         <h1><a href="#">G3 Architects</a></h1>
                     </div>
 
-                    <nav class="nav">
+                    <nav class="menu">
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Login</a></li>
+                        </ul>
+
+
+                    <div class="toggleBtn">
+                        <span>
+                            <i class="fa-solid fa-bars"></i>
+                        </span>
+                     </div>
+                    </nav>
+
+        
+
+                    <nav class="mobileDropDown">
                         <ul>
                             <li><a href="#">Home</a></li>
                             <li><a href="#">About</a></li>
@@ -42,7 +62,7 @@
                         <h1>
                             Brand New
                             <br>
-                            Group of Arvhitects
+                            Group of Architects
                         </h1>
                         <p>
                             There are many variations of passanger of Lorem Iqsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words wich don't look even
@@ -71,7 +91,7 @@
             <div class="container">
                 <div class="flex">
                     <div class="teamLeft">
-                        <div class="flex">
+                        <div class="grid">
                            
                             <img src="./img/team1.png" alt="">
                             <img src="./img/team2.png" alt="">
@@ -154,10 +174,11 @@
                     <div class="featureRight">
                         <div class="image">
                             <img src="./img/architect.png" alt="">
-                        </div>
+
                         <div class="afterText">
                             <h1>10+ Year</h1>
                             <p>Experience</p>
+                        </div>
                         </div>
                     </div>
                 </div>
@@ -255,6 +276,10 @@
             </div>
         </div>
      </footer>
+
+
+
+     <script src="menu.js"></script>
     
 </body>
 </html>
