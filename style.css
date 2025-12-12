@@ -408,6 +408,7 @@ p{
 	position: absolute;
 	bottom: -50px;
 	left: -48px;
+    /* margin-top: 1px; */
 }
 .sponsorSection img {
 	width: 150px;
